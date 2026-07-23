@@ -34,3 +34,6 @@ python app.py            # website → http://127.0.0.1:5000
 
 See `learn.txt` for viva notes and architecture details.
 # potato-disease
+<img width="511" height="767" alt="image" src="https://github.com/user-attachments/assets/5d9080c1-b163-4483-81a4-2865e2c15394" />
+<img width="525" height="721" alt="image" src="https://github.com/user-attachments/assets/4d152499-bb73-4e94-8ec6-c631b39a80d2" />
+<img width="341" height="798" alt="image" src="https://github.com/user-attachments/assets/62a99151-22ab-4fb0-afb1-2d8c64b74f7b" />
